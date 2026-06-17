@@ -1,67 +1,80 @@
-📌 Task Manager App (MERN)
+🚀 Task Manager App (MERN)
 
-A simple full-stack task management app with authentication and CRUD features.
+A full-stack task management application built using the MERN stack with secure authentication, role-based access control, and complete CRUD functionality for managing tasks efficiently.
 
-🚀 Features
-User register & login (JWT auth)
-Create, view, update, delete tasks
-Mark tasks as pending/completed
-Role-based access (admin/user)
-Protected routes
+✨ Features
+User authentication (Register / Login) using JWT
+Secure password hashing with bcrypt
+Create, read, update, and delete tasks (CRUD)
+Task status tracking (Pending / Completed)
+Role-based access control (Admin / User)
+Protected routes for authenticated users
+Admin privileges for managing all user tasks
+Responsive UI for smooth user experience
 🛠 Tech Stack
-
-Frontend:
-
+Frontend
 React (Vite)
+React Router DOM
 Axios
-React Router
 Tailwind CSS
-
-Backend:
-
+Backend
 Node.js
-Express
+Express.js
 MongoDB
 Mongoose
-JWT
+JSON Web Token (JWT)
+bcrypt.js
 📁 Project Structure
 backend/
 frontend/
 README.md
-⚙️ Setup Instructions
-1. Clone repo
-git clone <repo-url>
-cd project-folder
-2. Backend setup
+⚙️ Installation & Setup
+1. Clone the repository
+git clone https://github.com/hasu7/Primetrade.ai-assignment.git
+cd task-manager-app
+2. Backend Setup
 cd backend
 npm install
 
 Create .env file:
 
 PORT=5000
-MONGODB_URI=your_mongodb_uri
-JWT_SECRET=your_secret
+MONGODB_URI=your_mongodb_connection_string
+JWT_SECRET=your_secret_key
 
-Run backend:
+Run backend server:
 
 npm run dev
-3. Frontend setup
+3. Frontend Setup
 cd frontend
 npm install
 npm run dev
-🌐 API Routes
-Auth
+🌐 API Endpoints
+Authentication Routes
 POST /api/v1/auth/register
 POST /api/v1/auth/login
-Tasks (Protected)
-GET /api/v1/tasks
-POST /api/v1/tasks
-PUT /api/v1/tasks/:id
+Task Routes (Protected)
+GET    /api/v1/tasks
+POST   /api/v1/tasks
+PUT    /api/v1/tasks/:id
 DELETE /api/v1/tasks/:id
-🔐 Notes
-Login required for tasks
-JWT stored in localStorage
-Admin can delete tasks
-📌 Status
-
-Project completed
+🔐 Authentication Flow
+Users register/login using credentials
+Server returns JWT token on successful login
+Token is stored in localStorage
+Token is sent in request headers for protected routes
+Middleware verifies token before granting access
+🧠 Key Highlights
+Secure authentication system using JWT
+Role-based authorization (Admin/User)
+RESTful API architecture
+Modular backend structure
+Clean separation of frontend and backend
+Fully functional CRUD system
+Production-ready project structure
+🚀 Future Improvements
+Task deadlines & reminders
+Drag and drop task board (Kanban style)
+Email notifications
+Activity logs for users
+Dark mode UI
