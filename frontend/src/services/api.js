@@ -7,7 +7,6 @@ const API = axios.create({
     "http://localhost:7000/api/v1"
 });
 
-// Attach token automatically
 API.interceptors.request.use((req) => {
   const token = localStorage.getItem("token");
 
