@@ -1,6 +1,6 @@
 import { useState, useContext } from "react";
 import API from "../services/api";
-import { AuthContext } from "../context/AuthContext";
+import { AuthContext } from "../context/AuthContext.jsx";
 import { useNavigate, Link } from "react-router-dom";
 
 function Login() {
